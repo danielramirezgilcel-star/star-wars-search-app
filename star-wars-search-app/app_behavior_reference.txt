@@ -1,0 +1,9 @@
+La aplicación realiza una petición HTTP utilizando Retrofit para obtener una lista de usuarios desde una API pública.
+
+Mientras se descargan los datos se muestra un CircularProgressIndicator.
+
+Si ocurre un problema de conexión se muestra un mensaje de error.
+
+Cuando la petición es exitosa, se presenta una lista de usuarios junto con una imagen cargada desde internet mediante la librería Coil.
+
+La aplicación utiliza Coroutines y un Repository para separar la lógica de acceso a datos de la interfaz de usuario.
